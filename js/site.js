@@ -85,6 +85,25 @@ document.addEventListener('click', (event) => {
   player.focus();
 });
 
+// ---------- Locked games ----------
+const nda = document.querySelector('.nda');
+for (const locked of document.querySelectorAll('.nav-locked')) {
+  locked.addEventListener('click', () => {
+    const game = locked.dataset.game;
+    nda.querySelector('h2').textContent = game;
+    nda.querySelector('a').href = `mailto:joshcookfair@gmail.com?subject=${encodeURIComponent(`Access to ${game}`)}`;
+    nda.showModal();
+  });
+}
+// Close from the button or by clicking outside the box.
+nda.addEventListener('click', (event) => {
+  if (event.target === nda) {
+    const box = nda.getBoundingClientRect();
+    const inside = event.clientX >= box.left && event.clientX <= box.right && event.clientY >= box.top && event.clientY <= box.bottom;
+    if (!inside) nda.close();
+  } else if (event.target.closest('button')) nda.close();
+});
+
 // ---------- Full-size images ----------
 const lightbox = document.querySelector('.lightbox');
 const fullImage = lightbox.querySelector('img');
