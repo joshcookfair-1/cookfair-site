@@ -10,10 +10,13 @@ Git ignores `originals/`, so back that folder up somewhere else.
 
 ## Edit
 
+- `index.html`: the whole site. Each project is a `<section>`, and each `class="row"` holds
+  one image (full width) or several (side by side, matched in height).
+  For a new image, set `--ratio` to its width divided by its height.
 - `css/style.css`: fonts, colors and spacing are at the top.
-- `index.html`: the home page grid.
-- `about/index.html`: the About page.
-- One folder per project, such as `pubg-drone/index.html`.
+- Light or dark: `data-theme` on line 2 of `index.html` sets what new visitors see. The sidebar
+  toggle switches it, and the browser remembers the choice.
+- The project folders, such as `pubg-drone/`, only forward old links to the home page.
 
 Open `index.html` in a browser to preview. YouTube videos may refuse to play that way;
 they need a web address, so check them on the GitHub address below.

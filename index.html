@@ -1,73 +1,384 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>COOKFAIR</title>
 <meta name="description" content="Portfolio of Josh Cookfair, creative lead and UX/UI designer for games.">
 <meta property="og:title" content="COOKFAIR">
-<meta property="og:site_name" content="COOKFAIR">
+<meta property="og:description" content="Portfolio of Josh Cookfair, creative lead and UX/UI designer for games.">
+<meta property="og:image" content="https://www.cookfair.me/images/pubg-ranked-mode/01-r-title.jpg">
 <meta property="og:type" content="website">
-<link rel="icon" href="./favicon.ico">
-<link rel="stylesheet" href="./css/style.css">
-<script src="./js/site.js" defer></script>
+<link rel="icon" href="favicon.ico">
+<script>
+  // Use the visitor's last choice from the light/dark toggle, before the page is drawn.
+  try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+</script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/site.js" defer></script>
 </head>
-<body class="page-home">
-<header class="site-header">
-  <a class="logo" href="./">COOKFAIR</a>
-  <nav>
-    <a href="./" aria-current="page">Work</a>
-    <a href="./about/">About</a>
-  </nav>
-</header>
-<main>
-<h1 class="sr-only">Work</h1>
-<div class="grid">
-  <a class="tile" href="pubg-ranked-mode/">
-    <img src="images/thumbs/pubg-ranked-mode.jpg" width="4500" height="2648" alt="">
-    <h2>PUBG: Ranked Mode</h2>
-  </a>
-  <a class="tile" href="pubg-weapon-mastery/">
-    <img src="images/thumbs/pubg-weapon-mastery.jpg" width="4500" height="2648" alt="">
-    <h2>PUBG: Weapon Mastery</h2>
-  </a>
-  <a class="tile" href="pubg-survival-mastery/">
-    <img src="images/thumbs/pubg-survival-mastery.jpg" width="4500" height="2648" alt="">
-    <h2>PUBG: Survival Mastery</h2>
-  </a>
-  <a class="tile" href="pubg-lunar-new-year/">
-    <img src="images/thumbs/pubg-lunar-new-year.jpg" width="4500" height="2648" alt="">
-    <h2>PUBG: Lunar New Year</h2>
-  </a>
-  <a class="tile" href="survivance/">
-    <img src="images/thumbs/survivance.jpg" width="4500" height="2648" alt="" loading="lazy">
-    <h2>PUBG: Client Update</h2>
-  </a>
-  <a class="tile" href="pubg-drone/">
-    <img src="images/thumbs/pubg-drone.jpg" width="4500" height="2648" alt="" loading="lazy">
-    <h2>PUBG: Drone</h2>
-  </a>
-  <a class="tile" href="runes-reforged/">
-    <img src="images/thumbs/runes-reforged.jpg" width="4500" height="2648" alt="" loading="lazy">
-    <h2>League of Legends: Runes Reforged</h2>
-  </a>
-  <a class="tile" href="boarding-parties/">
-    <img src="images/thumbs/boarding-parties.jpg" width="4500" height="2648" alt="" loading="lazy">
-    <h2>League of Legends: Bilgewater Boarding Parties</h2>
-  </a>
-  <a class="tile" href="league-of-legends-purchase-portal/">
-    <img src="images/thumbs/league-of-legends-purchase-portal.jpg" width="4500" height="2648" alt="" loading="lazy">
-    <h2>League of Legends: Purchase Portal</h2>
-  </a>
-  <a class="tile" href="league-of-legends-esports/">
-    <img src="images/thumbs/league-of-legends-esports.jpg" width="4500" height="2648" alt="" loading="lazy">
-    <h2>League of Legends: Esports</h2>
-  </a>
-  <a class="tile" href="project-d/">
-    <img src="images/thumbs/project-d.png" width="1000" height="588" alt="" loading="lazy">
-    <h2>Hidden Leaf Games: “Project D”</h2>
-  </a>
-</div>
-</main>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="sidebar">
+    <div class="brand">
+      <h1><a href="#work">COOKFAIR</a></h1>
+      <p class="tagline">Creative Lead, UX/UI</p>
+      <p class="now-viewing" aria-hidden="true"></p>
+    </div>
+    <button class="menu-button" type="button" aria-label="Project menu" aria-expanded="false" aria-controls="menu"></button>
+    <div class="menu" id="menu">
+      <div class="menu-inner">
+      <nav aria-label="Projects">
+        <a class="nav-group" href="#pubg-ranked-mode">PUBG: Battlegrounds</a>
+        <ul>
+          <li><a href="#pubg-ranked-mode">Ranked Mode</a></li>
+          <li><a href="#pubg-weapon-mastery">Weapon Mastery</a></li>
+          <li><a href="#pubg-survival-mastery">Survival Mastery</a></li>
+          <li><a href="#pubg-lunar-new-year">Lunar New Year</a></li>
+          <li><a href="#survivance">Client Update</a></li>
+          <li><a href="#pubg-drone">Drone</a></li>
+        </ul>
+        <a class="nav-group" href="#runes-reforged">League of Legends</a>
+        <ul>
+          <li><a href="#runes-reforged">Runes Reforged</a></li>
+          <li><a href="#boarding-parties">Boarding Parties</a></li>
+          <li><a href="#league-of-legends-purchase-portal">Purchase Portal</a></li>
+          <li><a href="#league-of-legends-esports">Esports</a></li>
+        </ul>
+        <a class="nav-group" href="#project-d">Hidden Leaf Games</a>
+        <ul>
+          <li><a href="#project-d">Project D</a></li>
+        </ul>
+        <ul class="nav-about">
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-end">
+      <button class="theme-toggle" type="button">Light mode</button>
+      <div class="contact">
+        <a href="mailto:joshcookfair@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/joshcookfair">LinkedIn</a>
+        <a href="https://www.behance.net/joshcookfair/projects">Behance</a>
+        <a href="s/Resume-Jan-2024-1.pdf">Resume</a>
+      </div>
+      </div>
+      </div>
+    </div>
+  </header>
+  <div class="backdrop"></div>
+  <main id="work">
+      <section id="pubg-ranked-mode" class="project">
+        <h2>PUBG: Ranked Mode</h2>
+        <div class="intro">
+          <div class="summary"><p>Years in the making, PUBG Ranked mode launched with a splash and brought players back with the competitive system that PUBG had been missing. With a talented team of game designers, visual designers, contractors, and developers, we were able to not only launch a successful ranked system, but keep the hype going as we deliver unique and appealing rewards each season.</p></div>
+          <div class="credits"><p><strong>Battlegrounds:<br>Head of Creative</strong> // Josh Cookfair<br><strong>Visual Designers</strong> // Nick Kaloyeros, Kevin Geary<br><strong>System Design Lead</strong> // Jin Hwang<br><strong>Creative Project Manager</strong> // Yuliya Peshkova</p>
+<p><strong>External:<br>AtomHawk, Director</strong> // Nader Alikhani<br><strong>AtomHawk, 2D Artist</strong> // Artur Zima<br><strong>Concept Art House, 3D Insignias</strong></p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/pubg-ranked-mode/01-r-title.jpg"><img src="images/pubg-ranked-mode/01-r-title.jpg" width="4500" height="2648" alt="PUBG: Ranked Mode, image 1"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="j1TVccneedw" aria-label="Play video: PUBG: Ranked Mode"><img src="images/pubg-ranked-mode/02-video.jpg" width="1914" height="952" alt="PUBG: Ranked Mode, video preview" loading="lazy"></button>
+          <button class="video" style="--ratio: 1.778" data-youtube="UoF-2PUc1tE" aria-label="Play video: PUBG: Ranked Mode"><img src="images/pubg-ranked-mode/03-video.png" width="1912" height="957" alt="PUBG: Ranked Mode, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 3.582" href="images/pubg-ranked-mode/04-r-2.jpg"><img src="images/pubg-ranked-mode/04-r-2.jpg" width="1920" height="536" alt="PUBG: Ranked Mode, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/pubg-ranked-mode/05-r-4.jpg"><img src="images/pubg-ranked-mode/05-r-4.jpg" width="1920" height="1080" alt="PUBG: Ranked Mode, image 5" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.700" href="images/pubg-ranked-mode/06-r-3.jpg"><img src="images/pubg-ranked-mode/06-r-3.jpg" width="1920" height="711" alt="PUBG: Ranked Mode, image 6" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.000" href="images/pubg-ranked-mode/07-r-5.jpg"><img src="images/pubg-ranked-mode/07-r-5.jpg" width="1200" height="600" alt="PUBG: Ranked Mode, image 7" loading="lazy"></a>
+          <a class="shot" style="--ratio: 2.000" href="images/pubg-ranked-mode/08-r-6.jpg"><img src="images/pubg-ranked-mode/08-r-6.jpg" width="1200" height="600" alt="PUBG: Ranked Mode, image 8" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="pubg-weapon-mastery" class="project">
+        <h2>PUBG: Weapon Mastery</h2>
+        <div class="intro">
+          <div class="summary"><p>Progression is a critical fuel that motivates players to keep playing and striving for the next thing. Weapon Mastery is a feature that allows players to check their gun stats and earn rewards based on their skills. Working alongside a large team, I was able to lead the UX/UI team while working with contractors to produce appealing medals rewards and weapon charms.</p></div>
+          <div class="credits"><p><strong>Battlegrounds:<br>Creative Director</strong> // Josh Cookfair<br><strong>Creative</strong> // Nick Kaloyeros<br><strong>Creative Project Manager</strong> // Yuliya Peshkova</p>
+<p><strong>Contractors:</strong><br><strong>2D Art</strong> // Sam Thompson, Penguinside<br><strong>3D Art</strong> // Concept Art House</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/pubg-weapon-mastery/01-wm-0.jpg"><img src="images/pubg-weapon-mastery/01-wm-0.jpg" width="4500" height="2648" alt="PUBG: Weapon Mastery, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="5ensf4syqJ0" aria-label="Play video: PUBG: Weapon Mastery"><img src="images/pubg-weapon-mastery/02-video.png" width="1918" height="954" alt="PUBG: Weapon Mastery, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/pubg-weapon-mastery/03-wm-1.jpg"><img src="images/pubg-weapon-mastery/03-wm-1.jpg" width="4500" height="2648" alt="PUBG: Weapon Mastery, image 3" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.990" href="images/pubg-weapon-mastery/04-wm-2.jpg"><img src="images/pubg-weapon-mastery/04-wm-2.jpg" width="1200" height="603" alt="PUBG: Weapon Mastery, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 8.571" href="images/pubg-weapon-mastery/05-wm-3.jpg"><img src="images/pubg-weapon-mastery/05-wm-3.jpg" width="1200" height="140" alt="PUBG: Weapon Mastery, image 5" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 3.974" href="images/pubg-weapon-mastery/06-wm-4.jpg"><img src="images/pubg-weapon-mastery/06-wm-4.jpg" width="1200" height="302" alt="PUBG: Weapon Mastery, image 6" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 5.263" href="images/pubg-weapon-mastery/07-wm-5.png"><img src="images/pubg-weapon-mastery/07-wm-5.png" width="1200" height="228" alt="PUBG: Weapon Mastery, image 7" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="pubg-survival-mastery" class="project">
+        <h2>PUBG: Survival Mastery</h2>
+        <div class="intro">
+          <div class="summary"><p>Survival Mastery is a progression feature designed as a companion system to Weapon Mastery. Where Weapon Mastery is all about your proficiency in combat, Survival Mastery focuses on your story as a player. In other words, the goal with this system was to help you recognize your own abilities and reward your success after each match.</p>
+<p>With the UX/UI team, the system design team, and a talented contractor, I was able to lead the launch of Survival Mastery to the public in 2019.</p></div>
+          <div class="credits"><p><strong>Battlegrounds:</strong><br><strong>Creative Director</strong> // Josh Cookfair<br><strong>Creative</strong> // Kevin Geary<br><strong>System Design</strong> // Maynard Price<br><strong>Creative Project Manager</strong> // Yuliya Peshkova</p>
+<p><strong>Contractors:</strong><br><strong>2D Art</strong> // Super Top Secret</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/pubg-survival-mastery/01-sm-title.jpg"><img src="images/pubg-survival-mastery/01-sm-title.jpg" width="4500" height="2648" alt="PUBG: Survival Mastery, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="jhsK_7lYA6s" aria-label="Play video: PUBG: Survival Mastery"><img src="images/pubg-survival-mastery/02-video.png" width="1916" height="953" alt="PUBG: Survival Mastery, video preview" loading="lazy"></button>
+          <button class="video" style="--ratio: 1.778" data-youtube="5BuuG1wq3mQ" aria-label="Play video: PUBG: Survival Mastery"><img src="images/pubg-survival-mastery/03-video.jpg" width="1280" height="720" alt="PUBG: Survival Mastery, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 0.685" href="images/pubg-survival-mastery/04-sm-1.jpg"><img src="images/pubg-survival-mastery/04-sm-1.jpg" width="1200" height="1752" alt="PUBG: Survival Mastery, image 4" loading="lazy"></a>
+          <a class="shot" style="--ratio: 0.769" href="images/pubg-survival-mastery/05-sm-2.jpg"><img src="images/pubg-survival-mastery/05-sm-2.jpg" width="1200" height="1561" alt="PUBG: Survival Mastery, image 5" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.186" href="images/pubg-survival-mastery/06-sm-3.jpg"><img src="images/pubg-survival-mastery/06-sm-3.jpg" width="1200" height="549" alt="PUBG: Survival Mastery, image 6" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="pubg-lunar-new-year" class="project">
+        <h2>PUBG: Lunar New Year</h2>
+        <div class="intro">
+          <div class="summary"><p>The PUBG Lunar New Year Event was a limited time event that rewarded PUBG Players for logging in and preforming easy tasks after linking their global account. This was a quick project that allowed some creative freedom, and tied our website promotions team with our in-game team. I was able to lead the website design and implementation.</p></div>
+          <div class="credits"><p><strong>Battlegrounds:</strong><br><strong>Creative Director</strong> // Josh Cookfair<br><strong>Creative Lead</strong> // Nick Kaloyeros<br><strong>Developer</strong> // Scott Glasser</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/pubg-lunar-new-year/01-lny-1.jpg"><img src="images/pubg-lunar-new-year/01-lny-1.jpg" width="4500" height="2648" alt="PUBG: Lunar New Year, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="qNQti9UjvWs" aria-label="Play video: PUBG: Lunar New Year"><img src="images/pubg-lunar-new-year/02-video.png" width="1916" height="962" alt="PUBG: Lunar New Year, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.825" href="images/pubg-lunar-new-year/03-lny-2.jpg"><img src="images/pubg-lunar-new-year/03-lny-2.jpg" width="1400" height="767" alt="PUBG: Lunar New Year, image 3" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.825" href="images/pubg-lunar-new-year/04-lny-3.jpg"><img src="images/pubg-lunar-new-year/04-lny-3.jpg" width="1400" height="767" alt="PUBG: Lunar New Year, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 0.306" href="images/pubg-lunar-new-year/05-lny-4.jpg"><img src="images/pubg-lunar-new-year/05-lny-4.jpg" width="1400" height="4582" alt="PUBG: Lunar New Year, image 5" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="survivance" class="project">
+        <h2>PUBG: Client Update</h2>
+        <div class="intro">
+          <div class="summary"><p>Deemed “PUBG Survivance” I was able to pitch and lead the visual design for PUBG’s new client. Released with free-to-play, the refresh provided a better user experience and updated graphics to make the game feel fresh again.</p>
+<p>This project was a complete library re-haul when it came to button styles, fonts, and navigation. Though the UI was updated, we mostly wanted to keep a recognizable PUBG vibe for the player.</p></div>
+          <div class="credits"><p><strong>Battlegrounds:<br>Creative Director</strong> // Dave Curd<br><strong>Creative Lead</strong> // Josh Cookfair<br><strong>Creative Implementation Lead</strong> // Hwijun Moon<br><strong>Creative</strong> // Nick Kaloyeros</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/survivance/01-s-1.jpg"><img src="images/survivance/01-s-1.jpg" width="4500" height="2648" alt="PUBG: Client Update, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="AslA8YRlBA4" aria-label="Play video: PUBG: Client Update"><img src="images/survivance/02-video.png" width="1908" height="934" alt="PUBG: Client Update, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 0.387" href="images/survivance/03-s-3.jpg"><img src="images/survivance/03-s-3.jpg" width="1400" height="3613" alt="PUBG: Client Update, image 3" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/04-s-4.jpg"><img src="images/survivance/04-s-4.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 4" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/05-s-5.jpg"><img src="images/survivance/05-s-5.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 5" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/06-s-6.jpg"><img src="images/survivance/06-s-6.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 6" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/07-s-7.jpg"><img src="images/survivance/07-s-7.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 7" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/08-s-8.jpg"><img src="images/survivance/08-s-8.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 8" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/09-s-9.jpg"><img src="images/survivance/09-s-9.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 9" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/survivance/10-s-10.jpg"><img src="images/survivance/10-s-10.jpg" width="1920" height="1080" alt="PUBG: Client Update, image 10" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="pubg-drone" class="project">
+        <h2>PUBG: Drone</h2>
+        <div class="intro">
+          <div class="summary"><p>Drone, a new tactical gear, was added to PUBG: Battlegrounds alongside several other in-game equipment. I was able to lead the UI design and the UE4 implementation of this feature.</p></div>
+          <div class="credits"><p><strong>Battlegrounds:</strong><br><strong>UX/UI Lead</strong> // Josh Cookfair<br><strong>Creative</strong> // Nick Kaloyeros<br><strong>3D Model</strong> // Roderick Weiss</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/pubg-drone/01-drone-1.jpg"><img src="images/pubg-drone/01-drone-1.jpg" width="4500" height="2648" alt="PUBG: Drone, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="PCCVefuMYSg" aria-label="Play video: PUBG: Drone"><img src="images/pubg-drone/02-video.png" width="1916" height="967" alt="PUBG: Drone, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.661" href="images/pubg-drone/03-d-2.jpg"><img src="images/pubg-drone/03-d-2.jpg" width="1400" height="843" alt="PUBG: Drone, image 3" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="runes-reforged" class="project">
+        <h2>League of Legends: Runes Reforged</h2>
+        <div class="intro">
+          <div class="summary"><p>Runes were combined into a streamline system that could used to adapt and customize your play style in champ select. I was able to design the in-game HUD indicator for this feature.</p></div>
+          <div class="credits"><p><strong>Role:</strong><br>In-game UI/UX Designer</p>
+<p><strong>Client:</strong><br>Riot Games</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/runes-reforged/01-rr-cover.jpg"><img src="images/runes-reforged/01-rr-cover.jpg" width="4500" height="2648" alt="League of Legends: Runes Reforged, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <button class="video" style="--ratio: 1.778" data-youtube="bY67yCaGdno?start=93" aria-label="Play video: League of Legends: Runes Reforged"><img src="images/runes-reforged/02-video.png" width="1912" height="954" alt="League of Legends: Runes Reforged, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/runes-reforged/03-rr-1.jpg"><img src="images/runes-reforged/03-rr-1.jpg" width="1920" height="1080" alt="League of Legends: Runes Reforged, image 3" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.866" href="images/runes-reforged/04-rr-2.jpg"><img src="images/runes-reforged/04-rr-2.jpg" width="1920" height="670" alt="League of Legends: Runes Reforged, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.148" href="images/runes-reforged/05-rr-3.jpg"><img src="images/runes-reforged/05-rr-3.jpg" width="1920" height="894" alt="League of Legends: Runes Reforged, image 5" loading="lazy"></a>
+          <a class="shot" style="--ratio: 2.148" href="images/runes-reforged/06-rr-4.jpg"><img src="images/runes-reforged/06-rr-4.jpg" width="1920" height="894" alt="League of Legends: Runes Reforged, image 6" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 4.614" href="images/runes-reforged/07-rr-5.gif"><img src="images/runes-reforged/07-rr-5.gif" width="932" height="202" alt="League of Legends: Runes Reforged, image 7" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="boarding-parties" class="project">
+        <h2>League of Legends: Bilgewater Boarding Parties</h2>
+        <div class="intro">
+          <div class="summary"><p>Expanding upon Bligewater branding, I was able to incorporate the visual styles into other out-of-game aspects, such as the sanctioned event finder and the game client event page.</p></div>
+          <div class="credits"><p><strong>Role:</strong><br>UI/UX Designer</p>
+<p><strong>Client:</strong><br>Riot Games, All rights reserved</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/boarding-parties/01-bw-title.jpg"><img src="images/boarding-parties/01-bw-title.jpg" width="4500" height="2648" alt="League of Legends: Bilgewater Boarding Parties, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 3.550" href="images/boarding-parties/02-bw-2.jpg"><img src="images/boarding-parties/02-bw-2.jpg" width="1200" height="338" alt="League of Legends: Bilgewater Boarding Parties, image 2" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.655" href="images/boarding-parties/03-bw-3.jpg"><img src="images/boarding-parties/03-bw-3.jpg" width="1200" height="452" alt="League of Legends: Bilgewater Boarding Parties, image 3" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.990" href="images/boarding-parties/04-bw-1.jpg"><img src="images/boarding-parties/04-bw-1.jpg" width="1200" height="603" alt="League of Legends: Bilgewater Boarding Parties, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 4.286" href="images/boarding-parties/05-bw-4.jpg"><img src="images/boarding-parties/05-bw-4.jpg" width="1200" height="280" alt="League of Legends: Bilgewater Boarding Parties, image 5" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="league-of-legends-purchase-portal" class="project">
+        <h2>League of Legends: Purchase Portal</h2>
+        <div class="intro">
+          <div class="summary"><p>A refreshed purchase Portal within the LoL Client. I adapted already-established League of Legends styles and user flows to give the portal an updated look.</p></div>
+          <div class="credits"><p><strong>Role:</strong><br>UI/UX Designer</p>
+<p><strong>Client:</strong><br>Riot Games, All rights reserved</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/league-of-legends-purchase-portal/01-pp-title.jpg"><img src="images/league-of-legends-purchase-portal/01-pp-title.jpg" width="4500" height="2648" alt="League of Legends: Purchase Portal, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.840" href="images/league-of-legends-purchase-portal/02-pp-2.jpg"><img src="images/league-of-legends-purchase-portal/02-pp-2.jpg" width="1400" height="493" alt="League of Legends: Purchase Portal, image 2" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.047" href="images/league-of-legends-purchase-portal/03-pp-3.jpg"><img src="images/league-of-legends-purchase-portal/03-pp-3.jpg" width="1400" height="684" alt="League of Legends: Purchase Portal, image 3" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.825" href="images/league-of-legends-purchase-portal/04-pp-4.jpg"><img src="images/league-of-legends-purchase-portal/04-pp-4.jpg" width="1400" height="767" alt="League of Legends: Purchase Portal, image 4" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.825" href="images/league-of-legends-purchase-portal/05-pp-5.jpg"><img src="images/league-of-legends-purchase-portal/05-pp-5.jpg" width="1400" height="767" alt="League of Legends: Purchase Portal, image 5" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="league-of-legends-esports" class="project">
+        <h2>League of Legends: Esports</h2>
+        <div class="intro">
+          <div class="summary"><p>Esports-related notifications and store page. I was able to design notifications that alerted players to live esport matches, as well as updating the store page to show off the team icons that could be bought.</p></div>
+          <div class="credits"><p><strong>Role:</strong><br>UI/UX Designer</p>
+<p><strong>Client:</strong><br>Riot Games, All rights reserved</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.699" href="images/league-of-legends-esports/01-n-title.jpg"><img src="images/league-of-legends-esports/01-n-title.jpg" width="4500" height="2648" alt="League of Legends: Esports, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.728" href="images/league-of-legends-esports/02-n-1.jpg"><img src="images/league-of-legends-esports/02-n-1.jpg" width="1400" height="810" alt="League of Legends: Esports, image 2" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.728" href="images/league-of-legends-esports/03-n-2.jpg"><img src="images/league-of-legends-esports/03-n-2.jpg" width="1400" height="810" alt="League of Legends: Esports, image 3" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.414" href="images/league-of-legends-esports/04-n-3.jpg"><img src="images/league-of-legends-esports/04-n-3.jpg" width="1400" height="580" alt="League of Legends: Esports, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.728" href="images/league-of-legends-esports/05-n-4.jpg"><img src="images/league-of-legends-esports/05-n-4.jpg" width="1400" height="810" alt="League of Legends: Esports, image 5" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 3.846" href="images/league-of-legends-esports/06-n-5.jpg"><img src="images/league-of-legends-esports/06-n-5.jpg" width="1400" height="364" alt="League of Legends: Esports, image 6" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.044" href="images/league-of-legends-esports/07-n-6.jpg"><img src="images/league-of-legends-esports/07-n-6.jpg" width="1400" height="1341" alt="League of Legends: Esports, image 7" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="project-d" class="project">
+        <h2>Hidden Leaf Games: “Project D”</h2>
+        <div class="intro">
+          <div class="summary"><p>An unreleased Dungeon Extraction game that had the gameplay of a MOBA with the game flow of an Extractor. In this PvPvE, players battled in a multi-room dungeon and raced an ever-shrinking dungeon fog to gather as much loot as possible. After gaining enough experience points, players were able to channel their team an extraction portal and escape the dungeon with their loot.</p></div>
+          <div class="credits"><p><strong>Project D [Unreleased]:</strong></p>
+<p><strong>UX &amp; UI Designer</strong> // Josh Cookfair</p>
+<p><strong>Illustrations</strong> // Alessandra Fonseca</p></div>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.701" href="images/project-d/01-dungeonloadingthumb.png"><img src="images/project-d/01-dungeonloadingthumb.png" width="1000" height="588" alt="Hidden Leaf Games: “Project D”, image 1" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.779" href="images/project-d/02-berserker-creation.png"><img src="images/project-d/02-berserker-creation.png" width="1921" height="1080" alt="Hidden Leaf Games: “Project D”, image 2" loading="lazy"></a>
+          <button class="video" style="--ratio: 1.778" data-youtube="aMJKxDaZXaU" aria-label="Play video: Hidden Leaf Games: “Project D”"><img src="images/project-d/03-video.jpg" width="480" height="360" alt="Hidden Leaf Games: “Project D”, video preview" loading="lazy"></button>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.665" href="images/project-d/04-all.png"><img src="images/project-d/04-all.png" width="2652" height="995" alt="Hidden Leaf Games: “Project D”, image 4" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/05-merchant-trading-confirmation.png"><img src="images/project-d/05-merchant-trading-confirmation.png" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 5" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/06-merchant-blacksmith-buying.png"><img src="images/project-d/06-merchant-blacksmith-buying.png" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 6" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/07-merchant-trade.png"><img src="images/project-d/07-merchant-trade.png" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 7" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/08-merchant-closed-pawn-shop.png"><img src="images/project-d/08-merchant-closed-pawn-shop.png" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 8" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 2.150" href="images/project-d/09-huds.png"><img src="images/project-d/09-huds.png" width="1920" height="893" alt="Hidden Leaf Games: “Project D”, image 9" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/10-circlelife-1.png"><img src="images/project-d/10-circlelife-1.png" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 10" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/11-hud002-1.jpg"><img src="images/project-d/11-hud002-1.jpg" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 11" loading="lazy"></a>
+        </div>
+        <div class="row">
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/12-postmatch-1.jpg"><img src="images/project-d/12-postmatch-1.jpg" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 12" loading="lazy"></a>
+          <a class="shot" style="--ratio: 1.778" href="images/project-d/13-loot.png"><img src="images/project-d/13-loot.png" width="1920" height="1080" alt="Hidden Leaf Games: “Project D”, image 13" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="about" class="about">
+        <h2>About</h2>
+        <p class="bio">Hey! I’m a Creative lead with a specialty in UX/UI who has been lucky enough to work with some of the best in the industry including Riot Games, WB Games, and PUBG. I’ve been a visual designer in the gaming industry since 2011 starting with marketing and websites, and most recently game clients and HUD design and implementation. I enjoy both leading teams and getting into the details to contribute myself.</p>
+        <div class="about-columns">
+          <div>
+            <h3>Experience</h3>
+            <p><strong>Hidden Leaf Games</strong> // UX/UI Director</p>
+            <p><strong>PUBG</strong> // Creative Lead</p>
+            <p><strong>Madglory Studios</strong> // Creative Director</p>
+            <p><strong>Overit Studios</strong> // UX/UI Designer</p>
+            <p><strong>Brayton Graphics</strong> // Designer</p>
+          </div>
+          <div>
+            <h3>Contracted with</h3>
+            <p><strong>Riot Games</strong> // UX/UI Designer</p>
+            <p><strong>Riot Games</strong> // Website Designer</p>
+            <p><strong>WB Games</strong> // Marketing Designer</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p><strong>Email:</strong> <a href="mailto:joshcookfair@gmail.com">joshcookfair@gmail.com</a></p>
+            <p><strong>Resume:</strong> <a href="s/Resume-Jan-2024-1.pdf">PDF</a> // <a href="https://www.linkedin.com/in/joshcookfair">LinkedIn</a></p>
+            <p><strong>Behance:</strong> <a href="https://www.behance.net/joshcookfair/projects">Portfolio</a></p>
+          </div>
+        </div>
+      </section>
+  </main>
+  <dialog class="lightbox" aria-label="Full-size image">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <img src="data:," alt="">
+  </dialog>
 </body>
 </html>
