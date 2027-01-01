@@ -1,0 +1,235 @@
+# List of files for curl, read by download-images.cmd
+location
+fail
+create-dirs
+retry = 3
+parallel
+parallel-max = 6
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656083360293-M6P5YEEHGAJAR643HPH9/R-Title.jpg?format=original"
+output = "originals/pubg-ranked-mode/01-r-title.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656095519259-AS2ELMFDHJRDIXEN8RG3/image-asset.jpeg?format=original"
+output = "originals/pubg-ranked-mode/02-video.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656095615349-YJJZEHQNR88EQOJRHZZF/image-asset.png?format=original"
+output = "originals/pubg-ranked-mode/03-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656082778022-4VX1SYJATW034UDHNAUO/R-2.jpg?format=original"
+output = "originals/pubg-ranked-mode/04-r-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656083002686-M0QBKUMLJ2MG1GVW7ID3/R-4.jpg?format=original"
+output = "originals/pubg-ranked-mode/05-r-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656082778339-HC1HIKSBZ0HV519IWJ63/R-3.jpg?format=original"
+output = "originals/pubg-ranked-mode/06-r-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656083286643-OFMP4Y3LVZDU8OM9YAAU/R-5.jpg?format=original"
+output = "originals/pubg-ranked-mode/07-r-5.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656083286698-XYBCUA1H9BADS3JGWSOV/R-6.jpg?format=original"
+output = "originals/pubg-ranked-mode/08-r-6.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096016903-YUV6LBDTA726LPKET9J2/WM-0.jpg?format=original"
+output = "originals/pubg-weapon-mastery/01-wm-0.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096125378-0DZGX4LTXAO313FKHOXU/image-asset.png?format=original"
+output = "originals/pubg-weapon-mastery/02-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656090720209-H0BA85KVH4KU9IU67XRH/WM-1.jpg?format=original"
+output = "originals/pubg-weapon-mastery/03-wm-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656091263996-RGFKWKSC8BRTWEDM9A3H/WM-2.jpg?format=original"
+output = "originals/pubg-weapon-mastery/04-wm-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656091368011-5YACRR3FZJ85688THXAG/WM-3.jpg?format=original"
+output = "originals/pubg-weapon-mastery/05-wm-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656091368119-QT9GX10YHH7EPIGRAZ3I/WM-4.jpg?format=original"
+output = "originals/pubg-weapon-mastery/06-wm-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656091569479-OB83MQXMX1FZIPMO83YO/WM-5.png?format=original"
+output = "originals/pubg-weapon-mastery/07-wm-5.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656086123557-CJU9VMUE5YTZ2XT7N3Z3/SM-Title.jpg?format=original"
+output = "originals/pubg-survival-mastery/01-sm-title.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096704374-Q1DM3236DWP3BZFACCWQ/image-asset.png?format=original"
+output = "originals/pubg-survival-mastery/02-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096770335-EQCNDHL768DP6CTAHSZH/image-asset.jpeg?format=original"
+output = "originals/pubg-survival-mastery/03-video.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096628255-MQ8XUL6RC4ARJPZBGWXD/SM-1.jpg?format=original"
+output = "originals/pubg-survival-mastery/04-sm-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096628446-WOP8RX53MN66UO7K21GW/SM-2.jpg?format=original"
+output = "originals/pubg-survival-mastery/05-sm-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656096628789-VBDD5TSDGA1VC2ZFKLAY/SM-3.jpg?format=original"
+output = "originals/pubg-survival-mastery/06-sm-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100555456-21DVGZW6SFJWMN97CJSA/LNY-1.jpg?format=original"
+output = "originals/pubg-lunar-new-year/01-lny-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100886139-QZWLCWSRL28LZYEEXE6P/image-asset.png?format=original"
+output = "originals/pubg-lunar-new-year/02-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100914488-MC75V3CI78VLZ88XGSJV/LNY-2.jpg?format=original"
+output = "originals/pubg-lunar-new-year/03-lny-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100914688-YNGZJ7M6YBKILXXSY9UB/LNY-3.jpg?format=original"
+output = "originals/pubg-lunar-new-year/04-lny-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100916040-BGBKM7IPZA08ZR5YFMOB/LNY-4.jpg?format=original"
+output = "originals/pubg-lunar-new-year/05-lny-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656099580837-O904MBJOUTCVPJGD9OQG/S-1.jpg?format=original"
+output = "originals/survivance/01-s-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656099877472-MB8Q97S6RZ2VOY5DY5K8/image-asset.png?format=original"
+output = "originals/survivance/02-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100129786-UYZ3TGKJKDDERO41GQUU/S-3.jpg?format=original"
+output = "originals/survivance/03-s-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100145224-AZHG74CUI8C4KJA4B5IZ/S-4.jpg?format=original"
+output = "originals/survivance/04-s-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100145238-KLNTKRH025KQ3Z6RCS9Y/S-5.jpg?format=original"
+output = "originals/survivance/05-s-5.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100145795-TML5RH00DTZZ4ZT7V7TK/S-6.jpg?format=original"
+output = "originals/survivance/06-s-6.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100146620-M1PKKPG8G8W6FJUZTKZK/S-7.jpg?format=original"
+output = "originals/survivance/07-s-7.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100147148-86GQV9PZHMJP80C3F1EG/S-8.jpg?format=original"
+output = "originals/survivance/08-s-8.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100148190-QFIB6C15IKKQMPO0G8RK/S-9.jpg?format=original"
+output = "originals/survivance/09-s-9.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656100148672-W2ZPQTK11DEUFXICF0QK/S-10.jpg?format=original"
+output = "originals/survivance/10-s-10.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656097058297-7LQ5ER1TO1NU67701M19/Drone-1.jpg?format=original"
+output = "originals/pubg-drone/01-drone-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656097691860-GD1UEPMSB6DJGH7HOZMQ/image-asset.png?format=original"
+output = "originals/pubg-drone/02-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656097831505-XFVYTXZY210IST323RW3/D-2.jpg?format=original"
+output = "originals/pubg-drone/03-d-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656084172427-ZX7GM598ZIHEXPQ9WNYE/RR-cover.jpg?format=original"
+output = "originals/runes-reforged/01-rr-cover.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656101369039-EWPLB5KZNR3IYVAFTE7O/image-asset.png?format=original"
+output = "originals/runes-reforged/02-video.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656080211302-UY6OJ91Y2OQ9PVKCFW97/RR-1.jpg?format=original"
+output = "originals/runes-reforged/03-rr-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656080224895-Z4W6KE0EAHVW5VVYUQIQ/RR-2.jpg?format=original"
+output = "originals/runes-reforged/04-rr-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656080355260-MC1NPD8IINSTM2JV6BFB/RR-3.jpg?format=original"
+output = "originals/runes-reforged/05-rr-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656080403556-W8W4LWPS5DKBWOKZZ9CY/RR-4.jpg?format=original"
+output = "originals/runes-reforged/06-rr-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656081732865-RIU60D36U1LRH69H0CFA/RR-5.gif?format=original"
+output = "originals/runes-reforged/07-rr-5.gif"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656084748472-QOD1Y7SJOKDTILJ38A3G/BW-Title.jpg?format=original"
+output = "originals/boarding-parties/01-bw-title.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656085287685-Z4L0QFDDTPFC8F9HJLOU/BW-2.jpg?format=original"
+output = "originals/boarding-parties/02-bw-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656085288321-LE1RAYG2VK3NM926OB4P/BW-3.jpg?format=original"
+output = "originals/boarding-parties/03-bw-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656085418387-JBREIHV706FCGIR7FPSK/BW-1.jpg?format=original"
+output = "originals/boarding-parties/04-bw-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656085536729-0A4AOFC61B7096CZOK5A/BW-4.jpg?format=original"
+output = "originals/boarding-parties/05-bw-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656334805560-M4DRXY1XBI4PO0N9MAIO/PP-Title.jpg?format=original"
+output = "originals/league-of-legends-purchase-portal/01-pp-title.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656334696478-09SXJUTDEP06CN5WDSYR/PP-2.jpg?format=original"
+output = "originals/league-of-legends-purchase-portal/02-pp-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656334696412-W4RI8PV737VJB33IW29A/PP-3.jpg?format=original"
+output = "originals/league-of-legends-purchase-portal/03-pp-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656334697103-U99990N63F84IQO825JU/PP-4.jpg?format=original"
+output = "originals/league-of-legends-purchase-portal/04-pp-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656334697299-1XOZ0XH6G0KT6LF5AZSG/PP-5.jpg?format=original"
+output = "originals/league-of-legends-purchase-portal/05-pp-5.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335381847-MLIX3YIALQUB5UM6EVS5/N-Title.jpg?format=original"
+output = "originals/league-of-legends-esports/01-n-title.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335394296-EG5N6TGWBTPP7NTVKEVD/N-1.jpg?format=original"
+output = "originals/league-of-legends-esports/02-n-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335394290-71UWM71O6F79456KZIH5/N-2.jpg?format=original"
+output = "originals/league-of-legends-esports/03-n-2.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335394847-O4YL0N9X74S8QCYQVLRV/N-3.jpg?format=original"
+output = "originals/league-of-legends-esports/04-n-3.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335395278-5I81T5WU145337HKQXZC/N-4.jpg?format=original"
+output = "originals/league-of-legends-esports/05-n-4.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335395350-AWP663PA9OTVI18JQOJJ/N-5.jpg?format=original"
+output = "originals/league-of-legends-esports/06-n-5.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1656335396019-RGDNQT9JTM7TZT08QAVT/N-6.jpg?format=original"
+output = "originals/league-of-legends-esports/07-n-6.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1707132202311-3UP1A66986NM2RSGCD41/DungeonLoadingThumb.png?format=original"
+output = "originals/project-d/01-dungeonloadingthumb.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704812915683-OWGKXW7LYVHZHRCXAR1W/Berserker+Creation.png?format=original"
+output = "originals/project-d/02-berserker-creation.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814262488-6W6AUIN28GVN2YBFIE8K/image-asset.jpeg?format=original"
+output = "originals/project-d/03-video.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814522392-5LG3ZUO7169D6UVKCFHP/All.png?format=original"
+output = "originals/project-d/04-all.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814685105-0GF9UX4U9K3CVBRRQMHS/Merchant+-+Trading+Confirmation.png?format=original"
+output = "originals/project-d/05-merchant-trading-confirmation.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814713351-LPVQVSMVS00QK33YWSWZ/Merchant+-+Blacksmith+Buying.png?format=original"
+output = "originals/project-d/06-merchant-blacksmith-buying.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814684651-L4PJIKYX2RN0G8RVEULL/Merchant+-+trade.png?format=original"
+output = "originals/project-d/07-merchant-trade.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814687911-5R8VOWP31HJQJHAGAAI7/Merchant+Closed+Pawn+Shop.png?format=original"
+output = "originals/project-d/08-merchant-closed-pawn-shop.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814790817-YVADRB4BVCOUV6IB20R8/HUds.png?format=original"
+output = "originals/project-d/09-huds.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814816246-R686TB5WSQY8LJ16PFBO/CircleLife+%281%29.png?format=original"
+output = "originals/project-d/10-circlelife-1.png"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814851047-9MOKLNQ751A89BKI69UX/HUD002+%281%29.jpg?format=original"
+output = "originals/project-d/11-hud002-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814919574-OLXDU7E1F3WUTJKNBDY7/Postmatch-1.jpg?format=original"
+output = "originals/project-d/12-postmatch-1.jpg"
+
+url = "https://images.squarespace-cdn.com/content/v1/62b5c20482e6941cd04f0c61/1704814919387-LUIY5N7LEY4NO8XD1T46/Loot.png?format=original"
+output = "originals/project-d/13-loot.png"
