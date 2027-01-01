@@ -29,19 +29,41 @@ themeToggle.addEventListener('click', () => {
 labelToggle();
 
 // ---------- Highlight the project on screen ----------
-const links = new Map([...document.querySelectorAll('nav li a')].map((a) => [a.hash.slice(1), a]));
+// A link can cover several sections: list their ids in data-covers.
+const links = new Map();
+for (const a of document.querySelectorAll('nav li a, nav .nav-project')) {
+  for (const id of (a.dataset.covers ?? a.hash.slice(1)).split(' ')) links.set(id, a);
+}
 const nowViewing = document.querySelector('.now-viewing');
 const sections = [...document.querySelectorAll('main section')];
+
+// Show only the current game's projects. The short wait stops lists from
+// flickering open while the page scrolls past them.
+const folds = [...document.querySelectorAll('.fold')];
+let foldFor, foldTimer;
+function foldOthers(active) {
+  const open = active.closest('.fold');
+  if (open === foldFor) return;
+  const wait = foldFor === undefined ? 0 : 180;
+  foldFor = open;
+  clearTimeout(foldTimer);
+  foldTimer = setTimeout(() => {
+    for (const fold of folds) fold.classList.toggle('closed', fold !== open);
+  }, wait);
+}
+
 function highlight() {
   const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   const line = innerHeight * 0.35;
   const current = atEnd ? sections.at(-1)
     : sections.findLast((s) => s.getBoundingClientRect().top <= line) ?? sections[0];
-  for (const [id, link] of links) {
-    if (id === current.id) link.setAttribute('aria-current', 'true');
+  const active = links.get(current.id);
+  for (const link of links.values()) {
+    if (link === active) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   }
-  nowViewing.textContent = links.get(current.id).textContent;
+  foldOthers(active);
+  nowViewing.textContent = active.textContent;
 }
 addEventListener('scroll', highlight, { passive: true });
 addEventListener('resize', highlight);
